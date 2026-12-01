@@ -1,0 +1,6 @@
+{
+  "name": "Secure Enterprise Knowledge Intelligence Platform",
+  "description": "Enterprise-grade, security-focused permission-aware RAG knowledge platform with strict RBAC/ABAC access controls and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
